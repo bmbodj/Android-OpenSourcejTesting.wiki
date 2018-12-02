@@ -23,6 +23,8 @@ Another testing technique that was used in out project is black box testing. Our
 ##### Post conditions: (alternatives) : Game score is not update 
 
 ### Scenarios implemented 
+![Test](https://github.com/bmbodj/DummyProject1/blob/master/SystemAndAcceptance.png)
+
 #### System Test
 By using robotium we were able to test the  following functionalities
  -Proper setting up of the UI
@@ -30,7 +32,8 @@ By using robotium we were able to test the  following functionalities
 
 ##### Test Results
 All of our tests have successfully passed
-// Show Image 
+
+![Test](https://github.com/bmbodj/DummyProject1/blob/master/SystemTest.png)
 #### Acceptance tests
 By using Espresso automated recorder we tested the following scenarios
  
@@ -43,4 +46,4 @@ The second scenario is an alternative scenario  were multiple moves are done and
  #### Scenario 3:Update Game score 
 The third scenario is an alternative scenario that aims to capture 
 #### Example using espresso for acceptance test
-// show image 
+![Test](https://github.com/bmbodj/DummyProject1/blob/master/AcceptanceTest.png)
