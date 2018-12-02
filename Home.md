@@ -6,16 +6,16 @@ evosuite: genetic algorithm search based technique, branch coverage and conditio
 Another testing technique that was used in out project is black box testing. Our black box unit testing approach focused on the functionality of the AI class to ensure that it  behaved properly and satisfied a defined specification or use case.  In the case of our project we used exploratory testing as the requirements and specifications of the project were incomplete and we also wanted to verify if some conditions would be covered in the game. We believed it was a suitable approach as our tester was knowledgeable about the product and the implementation of the game. Using exploratory testing enhanced the overall coverage  and predictability of our unit testing effort.
 
 
-#### Use case :  Update game score 
-#### Actors: User 
-#### Precondition: Game has started and it is user's turn 
-#### Main Scenario:
+##### Use case :  Update game score 
+##### Actors: User 
+##### Precondition: Game has started and it is user's turn 
+##### Main Scenario:
 1.User plays  a move 
 2.System validate move and requests user for approval
 3.User approves move
 4. System displays move  on game board as well as updated score
 
-#### Alternatives 
+##### Alternatives 
 3.a User cancels move
 4.a System displays Unchanged score 
      
@@ -38,7 +38,7 @@ By using Espresso automated recorder we tested the following scenarios
 The first scenario is the main scenario that was mentioned  in the use case.
  
 ### Scenario 2:Update Game score
-ThE second scenario is an alternative scenario  were multiple moves are done and the update score is properly works.
+The second scenario is an alternative scenario  were multiple moves are done and the update score is properly works.
  It also captures  an aspect of the game rules ->"My score is : addition of the squares of the pieces I placed".
  ### Scenario 3:Update Game score 
 The third scenario is an alternative scenario that aims to capture 
