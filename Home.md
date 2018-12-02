@@ -19,8 +19,8 @@ Another testing technique that was used in out project is black box testing. Our
 3.a User cancels move
 4.a System displays Unchanged score 
      
-#### Post conditions: (main) : Game score is updated
-#### Post conditions: (alternatives) : Game score is not update 
+##### Post conditions: (main) : Game score is updated
+##### Post conditions: (alternatives) : Game score is not update 
 
 ### Scenarios implemented 
 ### System Test
