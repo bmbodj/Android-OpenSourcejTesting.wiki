@@ -23,24 +23,24 @@ Another testing technique that was used in out project is black box testing. Our
 ##### Post conditions: (alternatives) : Game score is not update 
 
 ### Scenarios implemented 
-### System Test
+#### System Test
 By using robotium we were able to test the  following functionalities
  -Proper setting up of the UI
 -Updating the game score
 
-### Test Results
+##### Test Results
 All of our tests have successfully passed
 // Show Image 
-### Acceptance tests
+#### Acceptance tests
 By using Espresso automated recorder we tested the following scenarios
  
-### Scenario 1:Update Game score 
+#### Scenario 1:Update Game score 
 The first scenario is the main scenario that was mentioned  in the use case.
  
-### Scenario 2:Update Game score
+#### Scenario 2:Update Game score
 The second scenario is an alternative scenario  were multiple moves are done and the update score is properly works.
  It also captures  an aspect of the game rules ->"My score is : addition of the squares of the pieces I placed".
- ### Scenario 3:Update Game score 
+ #### Scenario 3:Update Game score 
 The third scenario is an alternative scenario that aims to capture 
-### Example using espresso for acceptance test
+#### Example using espresso for acceptance test
 // show image 
